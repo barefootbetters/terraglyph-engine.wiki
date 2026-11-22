@@ -32,11 +32,12 @@ at; nothing here distributes copyrighted content.
 
 ### Where can I buy or find the games?
 
-These are out-of-print CD-ROM titles from 2000–2002, so there's no digital
-storefront for them — original discs turn up secondhand (eBay, Amazon
-Marketplace, and used-software sellers). [MobyGames](https://www.mobygames.com/)
-is the authoritative catalog for pinning down the exact release before you buy;
-each title's page lists its editions, platforms, and cover art.
+Honestly, you mostly can't *buy* them anymore — these are out-of-print CD-ROMs
+from 2000–2002, no storefront still carries them, and they never got a digital
+re-release (see **Not on Steam** below). The practical way to get a playable copy
+today is a preserved disc image from the **Internet Archive** (links below).
+[MobyGames](https://www.mobygames.com/) is the catalog for pinning down the exact
+release — each title's page lists its editions, platforms, and cover art.
 
 The titles this engine targets:
 
@@ -55,7 +56,6 @@ and
 [TerraGlyph Productions Limited](https://www.mobygames.com/company/35436/terraglyph-productions-limited/);
 the later *Case File* title was published by
 [ImageBuilder Software](https://www.mobygames.com/company/3355/imagebuilder-software-inc/).
-Buying an original copy is how you get the game data this project doesn't ship.
 
 **Not on Steam.** We checked directly — none of the classic Learning Company
 *Scooby-Doo* titles are on Steam. The only Scooby *game* sold there is the
@@ -64,15 +64,17 @@ unrelated
 (WayForward / Warner Bros., 2014) — a modern title this engine doesn't touch, so
 Steam isn't where you'll find these.
 
-**Preserved copies.** Disc images are archived on the Internet Archive — two
-genuinely different builds: an
+**Get a playable copy — Internet Archive.** For *Showdown in Ghost Town*, two
+genuinely different builds are archived: an
 [earlier release](https://archive.org/details/scooby-doo-showdown-in-ghost-town-2000)
 and the
-[later v1.2 revision](https://archive.org/details/ShowdowninGhostTown1.2). They
-carry a different `Scooby.exe` and a different main `TGIFILE.ART` data archive (and
-a newer launcher, 3.0.50 vs 3.0.27), so they're distinct versions, not the same
-disc twice. [Emuparadise](https://www.emuparadise.me/roms-isos-games.php) catalogs
-the series as well, though it no longer hosts downloads.
+[later v1.2 revision](https://archive.org/details/ShowdowninGhostTown1.2) (different
+`Scooby.exe` and `TGIFILE.ART`, so they're distinct versions, not the same disc
+twice). ScummVM reads the disc image's files directly — that *is* the game. If
+you'd rather own a physical original, used discs still turn up secondhand (eBay,
+used-software sellers), but that's a collector's option, not a requirement.
+[Emuparadise](https://www.emuparadise.me/roms-isos-games.php) catalogs the series
+too, though it no longer hosts downloads.
 
 Curious how these were identified? The engine's casefile walks through
 [reconciling the TerraGlyph catalog against MobyGames](https://github.barefootbetters.com/scooby-engine/docs/work-packets/WP-011-casefile-decompdecomp/#mobygames-dev-catalog-reconciled-11-titles-two-entities-what-it-misses-2026-11-21)

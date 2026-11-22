@@ -11,10 +11,11 @@ platforms you build from source.
 
 ## Where to get the games
 
-These are out-of-print CD-ROMs from 2000–2002 — not sold on Steam, and long gone
-from retail shelves. You can buy an original disc secondhand (eBay, Amazon
-Marketplace, used-software sellers), or use a preserved disc image from the
-Internet Archive. [MobyGames](https://www.mobygames.com/) is the catalog for
+These are out-of-print CD-ROMs from 2000–2002 — not sold on Steam, and long out of
+print at retail. The practical way to get a playable copy is a preserved disc
+image from the Internet Archive (links below); ScummVM reads its files directly.
+If you'd rather own a physical original, used discs still turn up secondhand, but
+that's optional. [MobyGames](https://www.mobygames.com/) is the catalog for
 confirming the exact release:
 
 - *Scooby-Doo!: Show Down in Ghost Town* (2000) — [MobyGames](https://www.mobygames.com/game/52007/scooby-doo-show-down-in-ghost-town/) — **playable now**
