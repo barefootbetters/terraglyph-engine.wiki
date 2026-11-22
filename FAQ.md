@@ -57,6 +57,13 @@ the later *Case File* title was published by
 [ImageBuilder Software](https://www.mobygames.com/company/3355/imagebuilder-software-inc/).
 Buying an original copy is how you get the game data this project doesn't ship.
 
+**Not on Steam.** We checked directly — none of the classic Learning Company
+*Scooby-Doo* titles are on Steam. The only Scooby *game* sold there is the
+unrelated
+[*Scooby-Doo! & Looney Tunes Cartoon Universe: Adventure*](https://store.steampowered.com/app/294280/)
+(WayForward / Warner Bros., 2014) — a modern title this engine doesn't touch. So
+Steam is a dead end for these; secondhand discs are the only route.
+
 Curious how these were identified? The engine's casefile walks through
 [reconciling the TerraGlyph catalog against MobyGames](https://github.barefootbetters.com/scooby-engine/docs/work-packets/WP-011-casefile-decompdecomp/#mobygames-dev-catalog-reconciled-11-titles-two-entities-what-it-misses-2026-11-21)
 — which of these titles share the engine, and which ones the catalog misses.
