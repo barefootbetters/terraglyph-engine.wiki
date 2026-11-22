@@ -2,8 +2,7 @@ Welcome to the **Scooby-Doo ScummVM engine** — a preservation project that run
 The Learning Company's *Scooby-Doo* CD-ROM adventures (TerraGlyph, 2000–2003) on
 modern hardware through [ScummVM](https://www.scummvm.org/). *Showdown in Ghost
 Town* is playable as a Windows preview today; *Phantom of the Knight* is in
-development. You bring your own original game disc — this project ships **no**
-game data.
+development. You bring your own original game disc.
 
 <a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P01_Town_Center.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P01_Town_Center.png" width="520" alt="Showdown in Ghost Town — Town Center, running in our engine"></a>
 
@@ -14,7 +13,7 @@ game (640×480, the gang composited over the disc's own art). More: see
 ## ▶ Download & play
 
 A ready-to-run **64-bit Windows** preview is published on the fork's releases —
-unzip and run, no build tools, no game data bundled.
+unzip and run, no build tools needed.
 
 **[⬇ Download the latest Windows preview](https://github.com/barefootbetters/scummvm/releases/latest)**
 
@@ -37,7 +36,8 @@ is always the authoritative version.
 ## Good to know
 
 - **You supply the games.** You need your own original *Scooby-Doo* CD-ROM (or a
-  copy of its files). Nothing here ships copyrighted content.
+  copy of its files) to play — see [[Download and Install|Download-and-Install]]
+  for where to get one.
 - **This is a fork, not official ScummVM.** The engine lives on our own fork of
   ScummVM and isn't part of upstream — see
   [why it's a fork](https://github.barefootbetters.com/scooby-engine/docs/reference/why-forked-scummvm/).

@@ -26,9 +26,10 @@ policy asks for a human sole author) is on
 
 ### Do I need to own the game?
 
-Yes. This project ships **no** game data — you supply your own original
-*Scooby-Doo* CD-ROM (or a copy of its files). ScummVM reads the disc you point it
-at; nothing here distributes copyrighted content.
+Yes — you point ScummVM at your own original *Scooby-Doo* disc (or a copy of its
+files) and it reads them directly. See
+[Where can I buy or find the games?](#where-can-i-buy-or-find-the-games) below for
+how to get one.
 
 ### Where can I buy or find the games?
 

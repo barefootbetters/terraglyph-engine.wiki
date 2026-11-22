@@ -5,9 +5,9 @@ The engine is **not** in stock/upstream ScummVM — it lives on our fork,
 `scooby-engine`). On **Windows** you can grab a ready-to-run preview; on other
 platforms you build from source.
 
-> **You supply the games.** This project distributes **no** game data. You need
-> your own original *Scooby-Doo* CD-ROM (or a copy of its files). ScummVM reads
-> the disc you point it at; nothing here ships copyrighted content.
+> **You supply the games.** You need your own original *Scooby-Doo* CD-ROM (or a
+> copy of its files) — ScummVM reads the disc you point it at. See
+> [Where to get the games](#where-to-get-the-games) below.
 
 ## Where to get the games
 
@@ -40,8 +40,7 @@ for the developer catalog and the engine's title-reconciliation notes.
 ## Windows — the one-click preview
 
 A ready-to-run **64-bit Windows** preview is published on the fork's releases. It's
-portable (unzip and run; SDL2 and the runtime DLLs are bundled) and ships no game
-data.
+portable (unzip and run; SDL2 and the runtime DLLs are bundled).
 
 **[⬇ Download the latest Windows preview](https://github.com/barefootbetters/scummvm/releases/latest)**
 
