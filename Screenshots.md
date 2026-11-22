@@ -1,34 +1,34 @@
 # Screenshots
 
-A few rooms from *Scooby-Doo! Showdown in Ghost Town* (TerraGlyph / The Learning
-Company, 2000).
+Our `scooby` engine running *Scooby-Doo! Showdown in Ghost Town* — the engine's
+own 640×480 output: a decoded `TGIFILE.ART` background with the gang and room
+objects composited as sprites.
 
-> **What these are.** Every image below is a frame of the **original retail game**,
-> captured from a publicly available longplay and used here for documentation. The
-> engine reads these same rooms from the disc's own art (`TGIFILE.ART`) and
-> reproduces them — but **these particular frames are not screenshots of our engine
-> running.** Native captures of the engine itself are **pending** and will be added
-> here, clearly labelled as such, once taken. We won't pass reference frames off as
-> the port.
+> **These are our engine.** Every image below was captured from the engine itself
+> actually running the game (headlessly, via its built-in `test_script` harness,
+> against an original *Showdown* disc), not from the original retail game. Each was
+> verified by eye against the room. Provenance:
+> [engine-shots/index.md](https://github.com/barefootbetters/scooby-engine/blob/main/docs/assets/screenshots/engine-shots/index.md).
 
 <table>
 <tr>
-<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/showdown-screens/ROOM_P01_Town_Center.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/showdown-screens/ROOM_P01_Town_Center.png" width="360" alt="Town Center"></a><br><sub><i>Ghost Town — the central hub (original game).</i></sub></td>
-<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/showdown-screens/ROOM_P12_Saloon.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/showdown-screens/ROOM_P12_Saloon.png" width="360" alt="Saloon"></a><br><sub><i>The saloon, with Daphne (original game).</i></sub></td>
+<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/town_center.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/town_center.png" width="360" alt="Town Center"></a><br><sub><i>Ghost Town — the central hub (our engine).</i></sub></td>
+<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/saloon.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/saloon.png" width="360" alt="Saloon"></a><br><sub><i>The saloon — piano, "Root Beer 5¢", staircase (our engine).</i></sub></td>
 </tr>
 <tr>
-<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/showdown-screens/ROOM_P09_Railroad_Station.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/showdown-screens/ROOM_P09_Railroad_Station.png" width="360" alt="Railroad Station"></a><br><sub><i>The railroad station (original game).</i></sub></td>
-<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/showdown-screens/ROOM_P13_Bank.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/showdown-screens/ROOM_P13_Bank.png" width="360" alt="Bank"></a><br><sub><i>The bank (original game).</i></sub></td>
+<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/railroad_station.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/railroad_station.png" width="360" alt="Railroad Station"></a><br><sub><i>The R.R. depot, crows and locomotive (our engine).</i></sub></td>
+<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/bank.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/bank.png" width="360" alt="Bank"></a><br><sub><i>The bank, with the vault door (our engine).</i></sub></td>
 </tr>
 <tr>
-<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/showdown-screens/ROOM_P30_Horseshoe_Corral.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/showdown-screens/ROOM_P30_Horseshoe_Corral.png" width="360" alt="Horseshoe Corral"></a><br><sub><i>The horseshoe-toss minigame (original game).</i></sub></td>
-<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/showdown-screens/ROOM_P33_Chase_C1.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/showdown-screens/ROOM_P33_Chase_C1.png" width="360" alt="Chase sequence"></a><br><sub><i>A chase room (original game).</i></sub></td>
+<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/general_store.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/general_store.png" width="360" alt="General Store"></a><br><sub><i>The general-store interior — lantern, barrels, the snake (our engine).</i></sub></td>
+<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/horseshoe_corral.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/horseshoe_corral.png" width="360" alt="Horseshoe Corral"></a><br><sub><i>The horseshoe-toss minigame — note the in-engine cursor (our engine).</i></sub></td>
 </tr>
 </table>
 
-The full reference library — one frame per room, with provenance and timestamps —
-lives in the
-[engine repo](https://github.com/barefootbetters/scooby-engine/tree/main/docs/assets/screenshots/showdown-screens).
+For the reverse-engineering reference library — one frame per room captured from a
+longplay of the **original** game, used as ground truth for the decoder — see
+[showdown-screens](https://github.com/barefootbetters/scooby-engine/tree/main/docs/assets/screenshots/showdown-screens)
+in the engine repo.
 
 ## See also
 
