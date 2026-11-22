@@ -23,10 +23,13 @@ confirming the exact release:
 - *Scooby-Doo!: Case File #1 – The Glowing Bug Man* (2002) — [MobyGames](https://www.mobygames.com/game/28063/scooby-doo-case-file-1-the-glowing-bug-man/)
 - *Disney Activity Center: Disney's 102 Dalmatians* (2000) — [MobyGames](https://www.mobygames.com/game/120509/disney-activity-center-disneys-102-dalmatians/)
 
-**Preserved copies.** Original disc images are on the Internet Archive — the
-[2000 release](https://archive.org/details/scooby-doo-showdown-in-ghost-town-2000)
-and a later [v1.2 (2001)](https://archive.org/details/ShowdowninGhostTown1.2)
-revision (useful for telling the Riverdeep and TLC builds apart).
+**Preserved copies.** Disc images are archived on the Internet Archive — two
+genuinely different builds: an
+[earlier release](https://archive.org/details/scooby-doo-showdown-in-ghost-town-2000)
+and the
+[later v1.2 revision](https://archive.org/details/ShowdowninGhostTown1.2). They
+carry a different game executable and a different main `TGIFILE.ART` data archive,
+so they're distinct versions, not the same disc twice.
 [Emuparadise](https://www.emuparadise.me/roms-isos-games.php) catalogs the series
 too, though it no longer hosts downloads.
 

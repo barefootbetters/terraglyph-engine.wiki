@@ -64,12 +64,15 @@ unrelated
 (WayForward / Warner Bros., 2014) — a modern title this engine doesn't touch, so
 Steam isn't where you'll find these.
 
-**Preserved copies.** Original disc images are archived on the Internet Archive —
-the [2000 release](https://archive.org/details/scooby-doo-showdown-in-ghost-town-2000)
-and a later [v1.2 (2001)](https://archive.org/details/ShowdowninGhostTown1.2)
-revision among them (handy for telling the Riverdeep and TLC builds apart).
-[Emuparadise](https://www.emuparadise.me/roms-isos-games.php) catalogs the series
-as well, though it no longer hosts downloads.
+**Preserved copies.** Disc images are archived on the Internet Archive — two
+genuinely different builds: an
+[earlier release](https://archive.org/details/scooby-doo-showdown-in-ghost-town-2000)
+and the
+[later v1.2 revision](https://archive.org/details/ShowdowninGhostTown1.2). They
+carry a different `Scooby.exe` and a different main `TGIFILE.ART` data archive (and
+a newer launcher, 3.0.50 vs 3.0.27), so they're distinct versions, not the same
+disc twice. [Emuparadise](https://www.emuparadise.me/roms-isos-games.php) catalogs
+the series as well, though it no longer hosts downloads.
 
 Curious how these were identified? The engine's casefile walks through
 [reconciling the TerraGlyph catalog against MobyGames](https://github.barefootbetters.com/scooby-engine/docs/work-packets/WP-011-casefile-decompdecomp/#mobygames-dev-catalog-reconciled-11-titles-two-entities-what-it-misses-2026-11-21)
