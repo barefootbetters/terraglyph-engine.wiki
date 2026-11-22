@@ -30,6 +30,33 @@ Yes. This project ships **no** game data — you supply your own original
 *Scooby-Doo* CD-ROM (or a copy of its files). ScummVM reads the disc you point it
 at; nothing here distributes copyrighted content.
 
+### Where can I buy or find the games?
+
+These are out-of-print CD-ROM titles from 2000–2002, so there's no digital
+storefront for them — original discs turn up secondhand (eBay, Amazon
+Marketplace, and used-software sellers). [MobyGames](https://www.mobygames.com/)
+is the authoritative catalog for pinning down the exact release before you buy;
+each title's page lists its editions, platforms, and cover art.
+
+The titles this engine targets:
+
+| Title | MobyGames | Status here |
+|---|---|---|
+| *Scooby-Doo!: Show Down in Ghost Town* (2000) | [catalog page](https://www.mobygames.com/game/52007/scooby-doo-show-down-in-ghost-town/) | **Playable** (preview) |
+| *Scooby-Doo!: Phantom of the Knight* (2001) | [catalog page](https://www.mobygames.com/game/38439/scooby-doo-phantom-of-the-knight/) | In development |
+| *Scooby-Doo!: Jinx at the Sphinx* (2001) | [catalog page](https://www.mobygames.com/game/62493/scooby-doo-jinx-at-the-sphinx/) | In scope (not yet playable) |
+| *Scooby-Doo!: Case File #1 – The Glowing Bug Man* (2002) | [catalog page](https://www.mobygames.com/game/28063/scooby-doo-case-file-1-the-glowing-bug-man/) | In scope (not yet playable) |
+| *Disney Activity Center: Disney's 102 Dalmatians* (2000) | [catalog page](https://www.mobygames.com/game/120509/disney-activity-center-disneys-102-dalmatians/) | Same engine family (confirmed) |
+
+They all come from the same studio, **TerraGlyph** — its full catalog is on
+MobyGames under
+[TerraGlyph Interactive Studios, L.P.](https://www.mobygames.com/company/3679/terraglyph-interactive-studios-lp/)
+and
+[TerraGlyph Productions Limited](https://www.mobygames.com/company/35436/terraglyph-productions-limited/);
+the later *Case File* title was published by
+[ImageBuilder Software](https://www.mobygames.com/company/3355/imagebuilder-software-inc/).
+Buying an original copy is how you get the game data this project doesn't ship.
+
 ### Where do I report a problem?
 
 On the fork's issue tracker:
