@@ -71,5 +71,5 @@ this is a fork, **don't** file Scooby-engine issues on scummvm.org.
 
 ## See also
 
-- [[Download and Install|Download-and-Install]] · [[Screenshots]]
+- [[Download and Install|Download-and-Install]] · [[Screenshots]] · [Screen map](Screenshots#screen-map)
 - [Engine status & limitations](https://github.barefootbetters.com/scooby-engine/docs/reference/scummvm-wiki-scooby/)
