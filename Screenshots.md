@@ -2,26 +2,108 @@
 
 Our `scooby` engine running *Scooby-Doo! Showdown in Ghost Town* — the engine's
 own 640×480 output: a decoded `TGIFILE.ART` background with the gang and room
-objects composited as sprites.
+objects composited as sprites. This is the **complete room set** — every room the
+engine enumerates from the disc's art.
 
 > **These are our engine.** Every image below was captured from the engine itself
 > actually running the game (headlessly, via its built-in `test_script` harness,
 > against an original *Showdown* disc), not from the original retail game. Each was
-> verified by eye against the room. Provenance:
+> verified by eye before committing. Provenance:
 > [engine-shots/index.md](https://github.com/barefootbetters/scooby-engine/blob/main/docs/assets/screenshots/engine-shots/index.md).
+
+## Town & story
 
 <table>
 <tr>
-<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/town_center.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/town_center.png" width="360" alt="Town Center"></a><br><sub><i>Ghost Town — the central hub (our engine).</i></sub></td>
-<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/saloon.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/saloon.png" width="360" alt="Saloon"></a><br><sub><i>The saloon — piano, "Root Beer 5¢", staircase (our engine).</i></sub></td>
+<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P01_Town_Center.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P01_Town_Center.png" width="280" alt="Town Center"></a><br><sub><i>Town Center — the hub</i></sub></td>
+<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P02_Sheriffs_Office.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P02_Sheriffs_Office.png" width="280" alt="Sheriff's Office"></a><br><sub><i>Sheriff's Office</i></sub></td>
+<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P03_Street1.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P03_Street1.png" width="280" alt="Street 1"></a><br><sub><i>Street 1</i></sub></td>
 </tr>
 <tr>
-<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/railroad_station.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/railroad_station.png" width="360" alt="Railroad Station"></a><br><sub><i>The R.R. depot, crows and locomotive (our engine).</i></sub></td>
-<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/bank.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/bank.png" width="360" alt="Bank"></a><br><sub><i>The bank, with the vault door (our engine).</i></sub></td>
+<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P04_Street2.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P04_Street2.png" width="280" alt="Street 2"></a><br><sub><i>Street 2</i></sub></td>
+<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P05_Stage.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P05_Stage.png" width="280" alt="Stage"></a><br><sub><i>The theatre stage</i></sub></td>
+<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P06_Stage_Trapdoor.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P06_Stage_Trapdoor.png" width="280" alt="Stage Trapdoor"></a><br><sub><i>Stage — the trapdoor</i></sub></td>
 </tr>
 <tr>
-<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/general_store.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/general_store.png" width="360" alt="General Store"></a><br><sub><i>The general-store interior — lantern, barrels, the snake (our engine).</i></sub></td>
-<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/horseshoe_corral.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/horseshoe_corral.png" width="360" alt="Horseshoe Corral"></a><br><sub><i>The horseshoe-toss minigame — note the in-engine cursor (our engine).</i></sub></td>
+<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P07_Jail.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P07_Jail.png" width="280" alt="Jail"></a><br><sub><i>The jail</i></sub></td>
+<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P08_Post_Office.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P08_Post_Office.png" width="280" alt="Post Office"></a><br><sub><i>The post office</i></sub></td>
+<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P09_Railroad_Station.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P09_Railroad_Station.png" width="280" alt="Railroad Station"></a><br><sub><i>The R.R. depot</i></sub></td>
+</tr>
+<tr>
+<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P10_Front_Of_General_Store.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P10_Front_Of_General_Store.png" width="280" alt="Front of General Store"></a><br><sub><i>Outside the general store</i></sub></td>
+<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P11_Street3.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P11_Street3.png" width="280" alt="Street 3"></a><br><sub><i>Street 3 — saloon &amp; bank</i></sub></td>
+<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P12_Saloon.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P12_Saloon.png" width="280" alt="Saloon"></a><br><sub><i>The saloon</i></sub></td>
+</tr>
+<tr>
+<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P13_Bank.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P13_Bank.png" width="280" alt="Bank"></a><br><sub><i>The bank</i></sub></td>
+<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P15_General_Store_Interior.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P15_General_Store_Interior.png" width="280" alt="General Store Interior"></a><br><sub><i>General-store interior</i></sub></td>
+<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P16_Bank_Vault.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P16_Bank_Vault.png" width="280" alt="Bank Vault"></a><br><sub><i>The bank vault</i></sub></td>
+</tr>
+<tr>
+<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P17_Hotel_Hall.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P17_Hotel_Hall.png" width="280" alt="Hotel Hall"></a><br><sub><i>The hotel hall</i></sub></td>
+<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P18_Tunnel_Lit.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P18_Tunnel_Lit.png" width="280" alt="Tunnel"></a><br><sub><i>The lit tunnel</i></sub></td>
+<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P19_Back_Alley.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P19_Back_Alley.png" width="280" alt="Back Alley"></a><br><sub><i>The back alley</i></sub></td>
+</tr>
+<tr>
+<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P20_Hotel_Room.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P20_Hotel_Room.png" width="280" alt="Hotel Room"></a><br><sub><i>The hotel room</i></sub></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+
+## Boot Hill
+
+<table>
+<tr>
+<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P21_Boot_Hill1.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P21_Boot_Hill1.png" width="280" alt="Boot Hill 1"></a><br><sub><i>Boot Hill 1</i></sub></td>
+<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P22_Boot_Hill2.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P22_Boot_Hill2.png" width="280" alt="Boot Hill 2"></a><br><sub><i>Boot Hill 2 — the signpost</i></sub></td>
+<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P23_Boot_Hill3.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P23_Boot_Hill3.png" width="280" alt="Boot Hill 3"></a><br><sub><i>Boot Hill 3</i></sub></td>
+</tr>
+</table>
+
+## Chase sequences
+
+<table>
+<tr>
+<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P24_Chase_B1.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P24_Chase_B1.png" width="280" alt="Chase B1"></a><br><sub><i>Chase B1 — the runaway mine cart</i></sub></td>
+<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P25_Chase_B2.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P25_Chase_B2.png" width="280" alt="Chase B2"></a><br><sub><i>Chase B2</i></sub></td>
+<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P25A_Chase_B2_Closeup.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P25A_Chase_B2_Closeup.png" width="280" alt="Chase B2 close-up"></a><br><sub><i>Chase B2 — close-up</i></sub></td>
+</tr>
+<tr>
+<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P27_Chase_B4.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P27_Chase_B4.png" width="280" alt="Chase B4"></a><br><sub><i>Chase B4 — the canyon trestle</i></sub></td>
+<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P28_Chase_B5.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P28_Chase_B5.png" width="280" alt="Chase B5"></a><br><sub><i>Chase B5 — the ranch turn</i></sub></td>
+<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P33_Chase_C1.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P33_Chase_C1.png" width="280" alt="Chase C1"></a><br><sub><i>Chase C1</i></sub></td>
+</tr>
+<tr>
+<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P34_Chase_C5.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P34_Chase_C5.png" width="280" alt="Chase C5"></a><br><sub><i>Chase C5 — the spiral butte</i></sub></td>
+<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P35_Chase_C6.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P35_Chase_C6.png" width="280" alt="Chase C6"></a><br><sub><i>Chase C6</i></sub></td>
+<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P37_Chase_C2.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P37_Chase_C2.png" width="280" alt="Chase C2"></a><br><sub><i>Chase C2</i></sub></td>
+</tr>
+<tr>
+<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P38_Chase_C3.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P38_Chase_C3.png" width="280" alt="Chase C3"></a><br><sub><i>Chase C3</i></sub></td>
+<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P39_Chase_C4.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P39_Chase_C4.png" width="280" alt="Chase C4"></a><br><sub><i>Chase C4</i></sub></td>
+<td></td>
+</tr>
+</table>
+
+## Minigames &amp; more
+
+<table>
+<tr>
+<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P30_Horseshoe_Corral.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P30_Horseshoe_Corral.png" width="280" alt="Horseshoe Corral"></a><br><sub><i>Horseshoe-toss minigame</i></sub></td>
+<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P32_Pie_Noon.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P32_Pie_Noon.png" width="280" alt="Pie Noon"></a><br><sub><i>Pie Noon — the town square</i></sub></td>
+<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_Open_Safe.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_Open_Safe.png" width="280" alt="Open Safe"></a><br><sub><i>The open safe</i></sub></td>
+</tr>
+</table>
+
+## Title &amp; menu
+
+The engine renders the game's front-end too — these are UI screens, not rooms:
+
+<table>
+<tr>
+<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_Title_Screen.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_Title_Screen.png" width="280" alt="Title Screen"></a><br><sub><i>The title card</i></sub></td>
+<td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_Main_Menu.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_Main_Menu.png" width="280" alt="Main Menu"></a><br><sub><i>The main menu</i></sub></td>
 </tr>
 </table>
 

@@ -5,7 +5,7 @@ Town* is playable as a Windows preview today; *Phantom of the Knight* is in
 development. You bring your own original game disc — this project ships **no**
 game data.
 
-<a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/town_center.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/town_center.png" width="520" alt="Showdown in Ghost Town — Town Center, running in our engine"></a>
+<a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P01_Town_Center.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P01_Town_Center.png" width="520" alt="Showdown in Ghost Town — Town Center, running in our engine"></a>
 
 *Ghost Town, in* Showdown in Ghost Town *— our `scooby` engine actually running the
 game (640×480, the gang composited over the disc's own art). More: see
