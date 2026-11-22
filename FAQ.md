@@ -61,8 +61,15 @@ Buying an original copy is how you get the game data this project doesn't ship.
 *Scooby-Doo* titles are on Steam. The only Scooby *game* sold there is the
 unrelated
 [*Scooby-Doo! & Looney Tunes Cartoon Universe: Adventure*](https://store.steampowered.com/app/294280/)
-(WayForward / Warner Bros., 2014) — a modern title this engine doesn't touch. So
-Steam is a dead end for these; secondhand discs are the only route.
+(WayForward / Warner Bros., 2014) — a modern title this engine doesn't touch, so
+Steam isn't where you'll find these.
+
+**Preserved copies.** Original disc images are archived on the Internet Archive —
+the [2000 release](https://archive.org/details/scooby-doo-showdown-in-ghost-town-2000)
+and a later [v1.2 (2001)](https://archive.org/details/ShowdowninGhostTown1.2)
+revision among them (handy for telling the Riverdeep and TLC builds apart).
+[Emuparadise](https://www.emuparadise.me/roms-isos-games.php) catalogs the series
+as well, though it no longer hosts downloads.
 
 Curious how these were identified? The engine's casefile walks through
 [reconciling the TerraGlyph catalog against MobyGames](https://github.barefootbetters.com/scooby-engine/docs/work-packets/WP-011-casefile-decompdecomp/#mobygames-dev-catalog-reconciled-11-titles-two-entities-what-it-misses-2026-11-21)
