@@ -9,6 +9,24 @@ platforms you build from source.
 > your own original *Scooby-Doo* CD-ROM (or a copy of its files). ScummVM reads
 > the disc you point it at; nothing here ships copyrighted content.
 
+## Where to get the games
+
+These are out-of-print CD-ROMs from 2000–2002, so there's **no digital release and
+no legal download** — they aren't sold on Steam and aren't hosted on abandonware
+sites like Emuparadise. You need an original disc (or your own copy of its files),
+bought secondhand (eBay, Amazon Marketplace, used-software sellers).
+[MobyGames](https://www.mobygames.com/) is the catalog for confirming the exact
+release before you buy:
+
+- *Scooby-Doo!: Show Down in Ghost Town* (2000) — [MobyGames](https://www.mobygames.com/game/52007/scooby-doo-show-down-in-ghost-town/) — **playable now**
+- *Scooby-Doo!: Phantom of the Knight* (2001) — [MobyGames](https://www.mobygames.com/game/38439/scooby-doo-phantom-of-the-knight/) — in development
+- *Scooby-Doo!: Jinx at the Sphinx* (2001) — [MobyGames](https://www.mobygames.com/game/62493/scooby-doo-jinx-at-the-sphinx/)
+- *Scooby-Doo!: Case File #1 – The Glowing Bug Man* (2002) — [MobyGames](https://www.mobygames.com/game/28063/scooby-doo-case-file-1-the-glowing-bug-man/)
+- *Disney Activity Center: Disney's 102 Dalmatians* (2000) — [MobyGames](https://www.mobygames.com/game/120509/disney-activity-center-disneys-102-dalmatians/)
+
+See the [FAQ](https://github.com/barefootbetters/scooby-engine/wiki/FAQ#where-can-i-buy-or-find-the-games)
+for the developer catalog and the engine's title-reconciliation notes.
+
 ## Windows — the one-click preview
 
 A ready-to-run **64-bit Windows** preview is published on the fork's releases. It's
