@@ -87,7 +87,7 @@ On the fork's issue tracker:
 [barefootbetters/scummvm issues](https://github.com/barefootbetters/scummvm/issues).
 Include your OS, how you got the build (the Windows preview, or a source build with
 its `configure` flags), the title, and what you expected vs. what happened. Because
-this is a fork, **don't** file Scooby-engine issues on scummvm.org.
+this is a fork, **don't** file TerraGlyph-engine issues on scummvm.org.
 
 ## See also
 
