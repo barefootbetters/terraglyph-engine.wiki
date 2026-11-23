@@ -9,6 +9,6 @@
 
 **[⬇ Windows preview](https://github.com/barefootbetters/scummvm/releases/latest)**
 
-- [Engine status](https://github.barefootbetters.com/scooby-engine/docs/reference/scummvm-wiki-scooby/)
-- [Why a fork](https://github.barefootbetters.com/scooby-engine/docs/reference/why-forked-scummvm/)
+- [Engine status](https://github.barefootbetters.com/terraglyph-engine/docs/reference/scummvm-wiki-scooby/)
+- [Why a fork](https://github.barefootbetters.com/terraglyph-engine/docs/reference/why-forked-scummvm/)
 - [Report an issue](https://github.com/barefootbetters/scummvm/issues)

@@ -7,7 +7,7 @@ Knight* is still in development and is hidden unless you enable **Show games mar
 as unstable / testing** in ScummVM's **Global Options ▸ Miscellaneous** (older
 builds call it *"Show ScummVM in unstable mode"*). Either way, you can always add a
 title directly from its disc path with **Add Game…**. Full details are on the
-[install & run guide](https://github.barefootbetters.com/scooby-engine/docs/reference/download-and-install/#run-a-game).
+[install & run guide](https://github.barefootbetters.com/terraglyph-engine/docs/reference/download-and-install/#run-a-game).
 
 ### Where do I point ScummVM?
 
@@ -22,7 +22,7 @@ No. It's our own **fork** of ScummVM with the `terraglyph` engine added, not par
 upstream ScummVM — installing ScummVM from a package won't include it. The honest,
 longer answer (it's an AI-assisted reverse-engineering project, and upstream's
 policy asks for a human sole author) is on
-[Why the engine is a ScummVM fork](https://github.barefootbetters.com/scooby-engine/docs/reference/why-forked-scummvm/).
+[Why the engine is a ScummVM fork](https://github.barefootbetters.com/terraglyph-engine/docs/reference/why-forked-scummvm/).
 
 ### Do I need to own the game?
 
@@ -78,7 +78,7 @@ used-software sellers), but that's a collector's option, not a requirement.
 too, though it no longer hosts downloads.
 
 Curious how these were identified? The engine's casefile walks through
-[reconciling the TerraGlyph catalog against MobyGames](https://github.barefootbetters.com/scooby-engine/docs/work-packets/WP-011-casefile-decompdecomp/#mobygames-dev-catalog-reconciled-11-titles-two-entities-what-it-misses-2026-11-21)
+[reconciling the TerraGlyph catalog against MobyGames](https://github.barefootbetters.com/terraglyph-engine/docs/work-packets/WP-011-casefile-decompdecomp/#mobygames-dev-catalog-reconciled-11-titles-two-entities-what-it-misses-2026-11-21)
 — which of these titles share the engine, and which ones the catalog misses.
 
 ### Where do I report a problem?
@@ -92,4 +92,4 @@ this is a fork, **don't** file Scooby-engine issues on scummvm.org.
 ## See also
 
 - [[Download and Install|Download-and-Install]] · [[Screenshots]] · [Screen map](Screenshots#screen-map)
-- [Engine status & limitations](https://github.barefootbetters.com/scooby-engine/docs/reference/scummvm-wiki-scooby/)
+- [Engine status & limitations](https://github.barefootbetters.com/terraglyph-engine/docs/reference/scummvm-wiki-scooby/)

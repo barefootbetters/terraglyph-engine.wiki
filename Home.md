@@ -14,9 +14,9 @@ This project fixes the **technical** half of that: a
 game data you already own. *Showdown in Ghost Town* is playable as a Windows
 preview today; *Phantom of the Knight* is in development. (The full story —
 including the commercial dead end this engine *can't* fix — is on the
-[project README](https://github.com/barefootbetters/scooby-engine#the-broken-path-and-the-fix).)
+[project README](https://github.com/barefootbetters/terraglyph-engine#the-broken-path-and-the-fix).)
 
-<a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P01_Town_Center.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P01_Town_Center.png" width="520" alt="Showdown in Ghost Town — Town Center, running in our engine"></a>
+<a href="https://raw.githubusercontent.com/barefootbetters/terraglyph-engine/main/docs/assets/screenshots/engine-shots/ROOM_P01_Town_Center.png"><img src="https://raw.githubusercontent.com/barefootbetters/terraglyph-engine/main/docs/assets/screenshots/engine-shots/ROOM_P01_Town_Center.png" width="520" alt="Showdown in Ghost Town — Town Center, running in our engine"></a>
 
 *Ghost Town, in* Showdown in Ghost Town *— our `terraglyph` engine actually running the
 game (640×480, the gang composited over the disc's own art). More: see
@@ -42,7 +42,7 @@ Raspberry Pi) are on [[Download and Install|Download-and-Install]].
 | *Jinx at the Sphinx* · *Case File #1* · *Activity Challenge* | Detected but not yet playable |
 
 Per-title status moves as the work does — the
-[live status & limitations page](https://github.barefootbetters.com/scooby-engine/docs/reference/scummvm-wiki-scooby/)
+[live status & limitations page](https://github.barefootbetters.com/terraglyph-engine/docs/reference/scummvm-wiki-scooby/)
 is always the authoritative version.
 
 ## Good to know
@@ -52,7 +52,7 @@ is always the authoritative version.
   for where to get one.
 - **This is a fork, not official ScummVM.** The engine lives on our own fork of
   ScummVM and isn't part of upstream — see
-  [why it's a fork](https://github.barefootbetters.com/scooby-engine/docs/reference/why-forked-scummvm/).
+  [why it's a fork](https://github.barefootbetters.com/terraglyph-engine/docs/reference/why-forked-scummvm/).
 - **Testing-stage software.** Expect rough edges; only *Showdown* is playable so far.
 
 ## Pages

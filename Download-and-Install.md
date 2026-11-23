@@ -34,7 +34,7 @@ so they're distinct versions, not the same disc twice.
 [Emuparadise](https://www.emuparadise.me/roms-isos-games.php) catalogs the series
 too, though it no longer hosts downloads.
 
-See the [FAQ](https://github.com/barefootbetters/scooby-engine/wiki/FAQ#where-can-i-buy-or-find-the-games)
+See the [FAQ](https://github.com/barefootbetters/terraglyph-engine/wiki/FAQ#where-can-i-buy-or-find-the-games)
 for the developer catalog and the engine's title-reconciliation notes.
 
 ## Windows — the one-click preview
@@ -61,12 +61,12 @@ instructions — toolchains, `configure` flags, and how to verify the engine
 compiled in — live on the authoritative install guide (so there's one copy to keep
 current):
 
-**→ [Full install & build guide](https://github.barefootbetters.com/scooby-engine/docs/reference/download-and-install/)**
+**→ [Full install & build guide](https://github.barefootbetters.com/terraglyph-engine/docs/reference/download-and-install/)**
 
 That page also covers keeping a source build current with upstream ScummVM.
 
 ## See also
 
-- [Engine status & supported titles](https://github.barefootbetters.com/scooby-engine/docs/reference/scummvm-wiki-scooby/) — what's playable, data files, known limits
-- [Why the engine is a fork](https://github.barefootbetters.com/scooby-engine/docs/reference/why-forked-scummvm/)
+- [Engine status & supported titles](https://github.barefootbetters.com/terraglyph-engine/docs/reference/scummvm-wiki-scooby/) — what's playable, data files, known limits
+- [Why the engine is a fork](https://github.barefootbetters.com/terraglyph-engine/docs/reference/why-forked-scummvm/)
 - [[Screenshots]] · [[FAQ]]
