@@ -18,7 +18,7 @@ At your disc's **`\scooby\`** folder (or the disc root). That's the folder holdi
 
 ### Is this official ScummVM?
 
-No. It's our own **fork** of ScummVM with the `scooby` engine added, not part of
+No. It's our own **fork** of ScummVM with the `terraglyph` engine added, not part of
 upstream ScummVM — installing ScummVM from a package won't include it. The honest,
 longer answer (it's an AI-assisted reverse-engineering project, and upstream's
 policy asks for a human sole author) is on

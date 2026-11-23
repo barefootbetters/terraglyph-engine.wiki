@@ -1,6 +1,6 @@
 # Screenshots
 
-Our `scooby` engine running *Scooby-Doo! Showdown in Ghost Town* — the engine's
+Our `terraglyph` engine running *Scooby-Doo! Showdown in Ghost Town* — the engine's
 own 640×480 output: a decoded `TGIFILE.ART` background with the gang and room
 objects composited as sprites. This is the **complete room set** — every room the
 engine enumerates from the disc's art.
