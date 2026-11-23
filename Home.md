@@ -1,8 +1,20 @@
-Welcome to the **Scooby-Doo ScummVM engine** — a preservation project that runs
-The Learning Company's *Scooby-Doo* CD-ROM adventures (TerraGlyph, 2000–2003) on
-modern hardware through [ScummVM](https://www.scummvm.org/). *Showdown in Ghost
-Town* is playable as a Windows preview today; *Phantom of the Knight* is in
-development. You bring your own original game disc.
+Welcome to the **Scooby-Doo ScummVM engine**.
+
+In 2000 you could buy *Scooby-Doo! Showdown in Ghost Town* on CD, put the disc
+in your Windows PC, and play. More than twenty-five years later the game
+survives, but the computer it needed is gone: modern machines often can't even
+read the disc, the original Windows runtime is obsolete, and there's no
+authorized digital edition where you could simply buy another copy. *Owning an
+old game shouldn't require owning an old computer, and wanting to buy one
+shouldn't lead to a dead end.*
+
+This project fixes the **technical** half of that: a
+[ScummVM](https://www.scummvm.org/) engine that runs The Learning Company's
+*Scooby-Doo* CD-ROM adventures (TerraGlyph, 2000–2003) on modern hardware, from
+game data you already own. *Showdown in Ghost Town* is playable as a Windows
+preview today; *Phantom of the Knight* is in development. (The full story —
+including the commercial dead end this engine *can't* fix — is on the
+[project README](https://github.com/barefootbetters/scooby-engine#the-broken-path-and-the-fix).)
 
 <a href="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P01_Town_Center.png"><img src="https://raw.githubusercontent.com/barefootbetters/scooby-engine/main/docs/assets/screenshots/engine-shots/ROOM_P01_Town_Center.png" width="520" alt="Showdown in Ghost Town — Town Center, running in our engine"></a>
 
