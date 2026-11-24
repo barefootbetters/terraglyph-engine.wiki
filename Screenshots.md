@@ -257,7 +257,7 @@ The depot with the three birds.
 
 1. **Use the clock** to open the vault.
 2. **Open the strong box** to get the false teeth.
-3. You need the **combination to the safe** from _[source — the rest of this step was cut off; let me know and I'll fill it in]_.
+3. You need the **combination to the safe** — the paper that blows in for you to pick up during the R.R. chase.
 
 ### Back Alley
 
