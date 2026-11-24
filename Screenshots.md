@@ -216,6 +216,53 @@ Entry costs **2 Scooby Snacks** — earn them in the Hotel Hall pie fight first.
 1. **Save Jenny Lariat.**
 2. **Get a clue.**
 
+### Sheriff's Office
+
+1. **Use the pump handle** to get the key.
+2. **Talk with Sheriff Chuck D. Wagon.**
+3. **Answer his questions** — RG's is over the General Store; in Town Center, get the population sign and give it to the Sheriff.
+4. **Get a clue.**
+
+### Sheriff's jail
+
+1. You need the **oil can** to open the jail cell.
+
+### Jail Cell
+
+Entry costs **2 Scooby Snacks**.
+
+1. **Get the blanket** to cover the snacks.
+2. **Scooby jumps on the bed** to find a tunnel that goes to the Post Office.
+
+### Post Office
+
+1. You need the **lantern** from the General Store.
+
+### RG's General Store
+
+1. **Use the hammer** to remove the clock.
+
+### R.R. Depot
+
+The depot with the three birds.
+
+1. **Play the bells on the donkey** to wake up Gummy Bayer.
+2. **Get the assignment** to find his teeth.
+3. **Get a clue.**
+4. **Open the R.R. chase.**
+
+### R.R. Chase
+
+1. **Find student I. C. Double**, then fix his artifact to earn a clue — the combination paper blows in for you to pick up.
+2. **Ranch** — play horseshoes to earn Scooby Snacks.
+3. **Get the oil can.**
+
+### Bank
+
+1. **Use the clock** to open the vault.
+2. **Open the strong box** to get the false teeth.
+3. You need the **combination to the safe** from _[source — the rest of this step was cut off; let me know and I'll fill it in]_.
+
 ## See also
 
 - [[Download and Install|Download-and-Install]] — play it yourself
