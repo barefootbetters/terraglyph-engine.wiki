@@ -276,6 +276,9 @@ Entry costs **2 Scooby Snacks**. **Throw the blanket over the snakes** to get in
 Entry costs **2 Scooby Snacks**.
 
 1. **Pick the tombstone** the faceless rider was digging at — you spotted which one through the Saloon room window.
+2. **Get the 5th clue** — the gold brick.
+
+Then the **faceless rider** appears and **Fred captures him**, and **Officer Wyatt** arrives to close the case.
 
 ## See also
 
