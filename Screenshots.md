@@ -7,8 +7,9 @@ engine enumerates from the disc's art.
 
 > **These are our engine.** Every image below was captured from the engine itself
 > actually running the game (headlessly, via its built-in `test_script` harness,
-> against an original *Showdown* disc), not from the original retail game. Each was
-> verified by eye before committing. Provenance:
+> against an original *Showdown* disc — the end-credit frames below are from a
+> complete interactive playthrough of the Windows build), not from the original
+> retail game. Each was verified by eye before committing. Provenance:
 > [engine-shots/index.md](https://github.com/barefootbetters/terraglyph-engine/blob/main/docs/assets/screenshots/engine-shots/index.md).
 
 ## Screen map
@@ -190,6 +191,17 @@ The engine renders the game's front-end too — these are UI screens, not rooms:
 <tr>
 <td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/terraglyph-engine/main/docs/assets/screenshots/engine-shots/ROOM_Title_Screen.png"><img src="https://raw.githubusercontent.com/barefootbetters/terraglyph-engine/main/docs/assets/screenshots/engine-shots/ROOM_Title_Screen.png" width="280" alt="Title Screen"></a><br><sub><i>The title card</i></sub></td>
 <td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/terraglyph-engine/main/docs/assets/screenshots/engine-shots/ROOM_Main_Menu.png"><img src="https://raw.githubusercontent.com/barefootbetters/terraglyph-engine/main/docs/assets/screenshots/engine-shots/ROOM_Main_Menu.png" width="280" alt="Main Menu"></a><br><sub><i>The main menu</i></sub></td>
+</tr>
+</table>
+
+### End credits
+
+The engine plays the game's end-credit crawl right through to the studio cards —
+the gang composited beside the scrolling roll.
+
+<table>
+<tr>
+<td align="center"><a href="https://raw.githubusercontent.com/wiki/barefootbetters/terraglyph-engine/credits-crawl.png"><img src="https://raw.githubusercontent.com/wiki/barefootbetters/terraglyph-engine/credits-crawl.png" width="280" alt="End credits — the crawl"></a><br><sub><i>End credits — the crawl</i></sub></td>
 </tr>
 </table>
 
