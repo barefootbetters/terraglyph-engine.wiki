@@ -231,16 +231,12 @@ Entry costs **2 Scooby Snacks** — earn them in the Hotel Hall pie fight first.
 
 Entry costs **2 Scooby Snacks**.
 
-1. **Get the blanket** to cover the snacks.
+1. **Get the blanket** to cover the snakes.
 2. **Scooby jumps on the bed** to find a tunnel that goes to the Post Office.
 
 ### Post Office
 
 1. You need the **lantern** from the General Store.
-
-### RG's General Store
-
-1. **Use the hammer** to remove the clock.
 
 ### R.R. Depot
 
@@ -262,6 +258,24 @@ The depot with the three birds.
 1. **Use the clock** to open the vault.
 2. **Open the strong box** to get the false teeth.
 3. You need the **combination to the safe** from _[source — the rest of this step was cut off; let me know and I'll fill it in]_.
+
+### Back Alley
+
+From the Bank vault you reach the **Back Alley**, which leads to the General Store.
+
+### General Store
+
+Entry costs **2 Scooby Snacks**. **Throw the blanket over the snakes** to get in.
+
+1. **Use the hammer** to remove the clock (used at the Bank vault).
+2. **Get the lantern** — needed for the Post Office.
+3. A **new tunnel** opens that goes to Boot Hill.
+
+### Boot Hill
+
+Entry costs **2 Scooby Snacks**.
+
+1. **Pick the tombstone** the faceless rider was digging at — you spotted which one through the Saloon room window.
 
 ## See also
 
