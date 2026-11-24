@@ -198,6 +198,24 @@ longplay of the **original** game, used as ground truth for the decoder — see
 [showdown-screens](https://github.com/barefootbetters/terraglyph-engine/tree/main/docs/assets/screenshots/showdown-screens)
 in the engine repo.
 
+## Play guide
+
+A short walkthrough of two linked rooms, in play order.
+
+### Hotel Hall
+
+1. **Unchain Artie Fackt** — free him from his chains.
+2. **Get a clue from him** — once freed, he'll talk.
+3. **Ride the mechanical bull** — Scooby rides it to knock loose the pump lever.
+4. **Play the pie-fight game** — win it to earn Scooby Snacks.
+
+### Stage room
+
+Entry costs **2 Scooby Snacks** — earn them in the Hotel Hall pie fight first.
+
+1. **Save Jenny Lariat.**
+2. **Get a clue.**
+
 ## See also
 
 - [[Download and Install|Download-and-Install]] — play it yourself
