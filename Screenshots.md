@@ -201,7 +201,9 @@ the gang composited beside the scrolling roll.
 
 <table>
 <tr>
-<td align="center"><a href="https://raw.githubusercontent.com/wiki/barefootbetters/terraglyph-engine/credits-crawl.png"><img src="https://raw.githubusercontent.com/wiki/barefootbetters/terraglyph-engine/credits-crawl.png" width="280" alt="End credits — the crawl"></a><br><sub><i>End credits — the crawl</i></sub></td>
+<td align="center"><a href="https://raw.githubusercontent.com/wiki/barefootbetters/terraglyph-engine/credits-learning-company.png"><img src="https://raw.githubusercontent.com/wiki/barefootbetters/terraglyph-engine/credits-learning-company.png" width="280" alt="Credits — The Learning Company"></a><br><sub><i>The Learning Company</i></sub></td>
+<td align="center"><a href="https://raw.githubusercontent.com/wiki/barefootbetters/terraglyph-engine/credits-crawl.png"><img src="https://raw.githubusercontent.com/wiki/barefootbetters/terraglyph-engine/credits-crawl.png" width="280" alt="Credits — the crawl"></a><br><sub><i>The crawl</i></sub></td>
+<td align="center"><a href="https://raw.githubusercontent.com/wiki/barefootbetters/terraglyph-engine/credits-terraglyph.png"><img src="https://raw.githubusercontent.com/wiki/barefootbetters/terraglyph-engine/credits-terraglyph.png" width="280" alt="Credits — TerraGlyph Interactive Studios"></a><br><sub><i>TerraGlyph Interactive Studios — the engine's namesake</i></sub></td>
 </tr>
 </table>
 
