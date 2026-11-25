@@ -190,6 +190,7 @@ The engine renders the game's front-end too — these are UI screens, not rooms:
 <table>
 <tr>
 <td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/terraglyph-engine/main/docs/assets/screenshots/engine-shots/ROOM_Title_Screen.png"><img src="https://raw.githubusercontent.com/barefootbetters/terraglyph-engine/main/docs/assets/screenshots/engine-shots/ROOM_Title_Screen.png" width="280" alt="Title Screen"></a><br><sub><i>The title card</i></sub></td>
+<td align="center"><a href="https://raw.githubusercontent.com/wiki/barefootbetters/terraglyph-engine/sign-in.png"><img src="https://raw.githubusercontent.com/wiki/barefootbetters/terraglyph-engine/sign-in.png" width="280" alt="Sign In"></a><br><sub><i>The Sign In screen — enter your name, then Play</i></sub></td>
 <td align="center"><a href="https://raw.githubusercontent.com/barefootbetters/terraglyph-engine/main/docs/assets/screenshots/engine-shots/ROOM_Main_Menu.png"><img src="https://raw.githubusercontent.com/barefootbetters/terraglyph-engine/main/docs/assets/screenshots/engine-shots/ROOM_Main_Menu.png" width="280" alt="Main Menu"></a><br><sub><i>The main menu</i></sub></td>
 </tr>
 </table>
